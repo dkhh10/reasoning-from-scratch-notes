@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Downloaded model files and weights (re-downloadable, large)
+qwen3/
+*.pth
+*.pt
+*.safetensors
+*.bin
+
+# Secrets
+.env

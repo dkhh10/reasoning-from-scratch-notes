@@ -14,3 +14,6 @@ qwen3/
 
 # Secrets
 .env
+
+# Modal notebook (its output shows the Modal account name)
+ch06/ch06_modal_speed.ipynb

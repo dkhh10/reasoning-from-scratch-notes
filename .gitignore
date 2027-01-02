@@ -17,3 +17,7 @@ qwen3/
 
 # Modal notebook (its output shows the Modal account name)
 ch06/ch06_modal_speed.ipynb
+math500_test.json
+math_train.json
+math500-*.jsonl
+*_metrics.csv

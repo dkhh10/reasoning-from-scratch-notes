@@ -21,3 +21,6 @@ math500_test.json
 math_train.json
 math500-*.jsonl
 *_metrics.csv
+ch07/*.py
+ch07/*.pdf
+*_metrics.txt
